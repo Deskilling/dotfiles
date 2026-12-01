@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794344822,
-        "narHash": "sha256-/VGgPCPksaOUZQzcLbekAE0m9FdwB+fEzAs/gFKgf8A=",
+        "lastModified": 1795697098,
+        "narHash": "sha256-sju3vUqVKxu8H8f216Z0Q1mlB6vxS1PahV2MYQCCycE=",
         "owner": "Deskilling",
         "repo": "cde",
-        "rev": "608bf2bef36066fd99ee31b3de213103c8f08820",
+        "rev": "a501aa92f4c8dfed965ae2b0f727466ea173605e",
         "type": "github"
       },
       "original": {
@@ -69,11 +69,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1795501903,
-        "narHash": "sha256-Ds2VW2QXx0miiMRKGGq++wYj4fBWhjiFlUPeOHvWL4w=",
+        "lastModified": 1795871430,
+        "narHash": "sha256-hri36APyFTbFl/OT2SRm2lNfF8DccMGku6+CVBlrVKw=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "f9ac6c69c9daffed80f879a1135b3356c6db727d",
+        "rev": "3ed263bf58d97afc5058e1337d4f7bbb440bb156",
         "type": "github"
       },
       "original": {
@@ -84,11 +84,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "github"
       },
       "original": {
@@ -128,11 +128,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795544894,
-        "narHash": "sha256-YJ1xXmMuL3scvka/249R76eYytjkxo5blyptvwg3K0M=",
+        "lastModified": 1795903789,
+        "narHash": "sha256-XTm7P3uv2+7YerP6XL29fDmdPVz688Ex6hYBkl/hMhU=",
         "ref": "refs/heads/master",
-        "rev": "6cee8793f9789cfe8ae9c941ab19590c79b82231",
-        "revCount": 149,
+        "rev": "54be7ff5c933ed45a60be7860cdeb88a44c844b2",
+        "revCount": 226,
         "type": "git",
         "url": "file:///home/leif/.config/quickshell"
       },

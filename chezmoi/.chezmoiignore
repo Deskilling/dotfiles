@@ -1,0 +1,7 @@
+.DS_Store
+
+{{ if .nix }}
+.config/fontconfig
+.config/xdg-desktop-portal
+.config/xdg-desktop-portal-wlr
+{{ end }}
