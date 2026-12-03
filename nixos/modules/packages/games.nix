@@ -3,6 +3,7 @@
   environment.systemPackages = with pkgs; [
     osu-lazer-bin
     prismlauncher
+    modrinth-app
     r2modman
     heroic
   ];

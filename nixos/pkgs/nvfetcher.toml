@@ -1,0 +1,4 @@
+[modrinth-app]
+src.cmd = "curl -fsSL https://launcher-files.modrinth.com/updates.json | jq -r .version"
+fetch.url = "https://launcher-files.modrinth.com/versions/$ver/linux/Modrinth%20App_$ver_amd64.deb"
+url.name = "modrinth-app.deb"

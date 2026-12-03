@@ -1,0 +1,17 @@
+{
+    "modrinth-app": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "modrinth-app",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": "modrinth-app.deb",
+            "sha256": "sha256-qAiTS1U0eQZR4tdXwgkkZs9GZ0ZmYUCKWJuPnymYvHU=",
+            "type": "url",
+            "url": "https://launcher-files.modrinth.com/versions/0.24.0/linux/Modrinth%20App_0.24.0_amd64.deb"
+        },
+        "version": "0.24.0"
+    }
+}

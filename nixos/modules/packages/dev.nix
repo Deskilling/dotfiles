@@ -6,5 +6,10 @@
     nil
     nixd
     nixfmt
+
+    nix-init
+    nix-tree
+    nvfetcher
+    jq
   ];
 }

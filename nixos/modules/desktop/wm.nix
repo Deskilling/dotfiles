@@ -3,6 +3,7 @@
   imports = [ inputs.mangowm.nixosModules.mango ];
 
   programs.mango.enable = true;
+  programs.hyprland.enable = true;
 
   services.gnome.sushi.enable = true;
 

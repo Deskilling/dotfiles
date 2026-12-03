@@ -19,7 +19,7 @@
   };
 
   outputs =
-    { nixpkgs, ... }@inputs:
+    { self, nixpkgs, ... }@inputs:
     let
       mkHost =
         name:
@@ -34,5 +34,7 @@
     in
     {
       nixosConfigurations = nixpkgs.lib.genAttrs [ "desktop" "vm" ] mkHost;
+
+      legacyPackages.x86_64-linux = self.nixosConfigurations.desktop.pkgs;
     };
 }

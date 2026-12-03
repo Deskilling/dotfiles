@@ -11,10 +11,11 @@
     inputs.cde.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Shell
-    direnv
     starship
     zoxide
   ];
 
   environment.variables.EDITOR = "micro";
+
+  programs.direnv.enable = true;
 }
