@@ -2,7 +2,9 @@ set -U fish_greeting
 
 starship init fish | source
 cde-bin init fish | source
+{{ if not .nix -}}
 direnv hook fish | source
+{{ end -}}
 
 alias lg "lazygit"
 alias cm "chezmoi"
@@ -10,5 +12,5 @@ alias py "python3.14"
 
 {{ if .nix -}}
 alias rebuild "nh os switch ~/dotfiles/nixos#desktop";
-alias update "nh os switch --update ~/dotfiles/nixos#desktop";
+alias update "nvfetcher -c ~/dotfiles/nixos/pkgs/nvfetcher.toml -o ~/dotfiles/nixos/pkgs/_sources; and nh os switch --update ~/dotfiles/nixos#desktop";
 {{- end }}
