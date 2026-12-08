@@ -6,7 +6,7 @@ local error     = "rgb(f38ba8)"
 hl.config({
     general = {
         col = {
-            active_border = primary,
+            active_border = { colors = { primary, secondary }, angle = 45 },
             inactive_border = surface,
         },
     },

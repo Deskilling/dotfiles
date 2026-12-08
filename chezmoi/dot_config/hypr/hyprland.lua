@@ -20,35 +20,46 @@ hl.config({
         -- https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/
         allow_tearing    = true,
 
-        layout           = "dwindle",
+        layout           = "dwindle"
     },
 
     decoration = {
-        rounding         = 10,
+        rounding         = 6,
         rounding_power   = 2,
 
         active_opacity   = 1.0,
         inactive_opacity = 1.0,
 
-        blur = {
+        blur             = {
             enabled  = true,
-            size     = 3,
-            passes = 2,
+            variant  = "kawase",
+            size     = 4,
+            passes   = 2,
+            vibrancy = 0.2,
+            popups   = true
         },
 
-        wobble = {
-            enabled          = true,
-            mesh             = 12,    -- default is fine, higher is smoother but costs GPU
-            stiffness        = 250,   -- a bit snappier than the default 200
-            damping          = 20,    -- default 12 bounces a lot, this settles after a swing or two
-            mass             = 1,
-            intensity        = 0.15,  -- slightly gentler than the default 0.2
-            value_epsilon    = 0.25,
-            velocity_epsilon = 2,
+        shadow           = {
+            enabled = true,
+            range        = 20,
+            render_power = 3
         },
+
+        motion_blur      = {
+            enabled = true
+        }
+    },
+
+    misc = {
+        focus_on_activate = true,
+        vrr               = 0
+    },
+
+    render = {
+        direct_scanout = 1
     },
 
     animations = {
-        enabled = true,
-    },
+        enabled = true
+    }
 })
