@@ -6,4 +6,6 @@
       enable32Bit = true;
     };
   };
+
+  services.fwupd.enable = true;
 }

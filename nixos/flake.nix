@@ -12,6 +12,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprland.url = "github:hyprwm/Hyprland";
+
     saft = {
       url = "git+file:///home/leif/.config/quickshell";
       inputs.nixpkgs.follows = "nixpkgs";

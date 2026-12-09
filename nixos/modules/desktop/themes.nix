@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
     adw-gtk3
@@ -18,6 +18,8 @@
         icon-theme = "Fluent-dark";
         gtk-theme = "adw-gtk3-dark";
         color-scheme = "prefer-dark";
+        cursor-theme = "Adwaita";
+        cursor-size = lib.gvariant.mkInt32 24;
       };
     }
   ];
