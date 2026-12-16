@@ -3,6 +3,7 @@
   environment.systemPackages = with pkgs; [
     adw-gtk3
     adwaita-icon-theme
+    bibata-cursors
     hicolor-icon-theme
     papirus-icon-theme
     fluent-icon-theme
@@ -18,7 +19,7 @@
         icon-theme = "Fluent-dark";
         gtk-theme = "adw-gtk3-dark";
         color-scheme = "prefer-dark";
-        cursor-theme = "Adwaita";
+        cursor-theme = "Bibata-Modern-Classic";
         cursor-size = lib.gvariant.mkInt32 24;
       };
     }
