@@ -4,6 +4,7 @@
   nvsources,
   dpkg,
   writeShellScriptBin,
+  buildFHSEnv,
   autoPatchelfHook,
   wrapGAppsHook3,
   addDriverRunpath,
@@ -37,8 +38,7 @@
 }:
 
 let
-  gameLibs = lib.makeLibraryPath [
-    addDriverRunpath.driverLink
+  gameLibPkgs = [
     libGL
     libx11
     libxcursor
@@ -56,6 +56,8 @@ let
     pipewire
     udev
   ];
+
+  gameLibs = lib.makeLibraryPath ([ addDriverRunpath.driverLink ] ++ gameLibPkgs);
 
   javaWithGameLibs =
     jdk:
@@ -76,41 +78,53 @@ let
     xdg-dbus-proxy
     xrandr
   ];
+
+  wrapFHS =
+    base:
+    buildFHSEnv {
+      inherit (base) pname version meta;
+      targetPkgs = _: [ base ] ++ gameLibPkgs;
+      executableName = "ModrinthApp";
+      runScript = "ModrinthApp";
+      extraInstallCommands = "ln -s ${base}/share $out/share";
+    };
 in
-stdenv.mkDerivation {
-  inherit (nvsources.modrinth-app) pname version src;
+wrapFHS (
+  stdenv.mkDerivation {
+    inherit (nvsources.modrinth-app) pname version src;
 
-  nativeBuildInputs = [
-    dpkg
-    autoPatchelfHook
-    wrapGAppsHook3
-  ];
+    nativeBuildInputs = [
+      dpkg
+      autoPatchelfHook
+      wrapGAppsHook3
+    ];
 
-  buildInputs = [
-    glib-networking
-    gsettings-desktop-schemas
-    libseccomp
-    libsoup_3
-    webkitgtk_4_1
-  ];
+    buildInputs = [
+      glib-networking
+      gsettings-desktop-schemas
+      libseccomp
+      libsoup_3
+      webkitgtk_4_1
+    ];
 
-  installPhase = ''
-    runHook preInstall
-    mkdir -p $out
-    cp -r usr/bin usr/share $out/
-    runHook postInstall
-  '';
+    installPhase = ''
+      runHook preInstall
+      mkdir -p $out
+      cp -r usr/bin usr/share $out/
+      runHook postInstall
+    '';
 
-  preFixup = ''
-    gappsWrapperArgs+=(
-      --prefix PATH : ${lib.makeSearchPath "bin" javas}
-      --prefix PATH : ${lib.makeBinPath tools}
-      --prefix LD_LIBRARY_PATH : ${gameLibs}
-    )
-  '';
+    preFixup = ''
+      gappsWrapperArgs+=(
+        --prefix PATH : ${lib.makeSearchPath "bin" javas}
+        --prefix PATH : ${lib.makeBinPath tools}
+        --prefix LD_LIBRARY_PATH : ${gameLibs}
+      )
+    '';
 
-  meta = {
-    mainProgram = "ModrinthApp";
-    license = lib.licenses.unfreeRedistributable;
-  };
-}
+    meta = {
+      mainProgram = "ModrinthApp";
+      license = lib.licenses.unfreeRedistributable;
+    };
+  }
+)
