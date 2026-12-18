@@ -31,14 +31,12 @@ end
 -- See https://wiki.hypr.land/Configuring/Basics/Autostart/
 hl.on("hyprland.start", function()
     hl.exec_cmd("quickshell")
+    hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
 end)
 
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 hl.env("XCURSOR_SIZE", "24")
 hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
-
-hl.env("HYPRCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
 
 hl.env("GTK_USE_PORTAL", "1")
 hl.env("GDK_BACKEND", "wayland,x11,*")
