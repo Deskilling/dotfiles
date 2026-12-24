@@ -50,6 +50,11 @@ input_path = "~/.config/matugen/templates/rio.toml"
 output_path = "~/.config/rio/themes/matugen.toml"
 post_hook = "touch ~/.config/rio/config.toml"
 
+[templates.fish]
+input_path = "~/.config/matugen/templates/fish.fish"
+output_path = "~/.config/fish/matugen.fish"
+post_hook = "fish -c 'source ~/.config/fish/matugen.fish'"
+
 [templates.rofi]
 input_path = "~/.config/matugen/templates/rofi.rasi"
 output_path = "~/.config/rofi/colors.rasi"

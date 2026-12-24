@@ -72,7 +72,7 @@
 
     --headerbar-bg-color: {{colors.surface.default.hex}};
     --headerbar-fg-color: {{colors.on_surface.default.hex}};
-    --headerbar-backdrop-color: @window_bg_color;
+    --headerbar-backdrop-color: {{colors.surface.default.hex}};
 
     --popover-bg-color: {{colors.surface_container.default.hex}};
     --popover-fg-color: {{colors.on_surface.default.hex}};
@@ -88,8 +88,8 @@
 
     --sidebar-bg-color: {{colors.surface_container.default.hex}};
     --sidebar-fg-color: {{colors.on_surface.default.hex}};
-    --sidebar-backdrop-color: @window_bg_color;
-    --sidebar-border-color: @window_bg_color;
+    --sidebar-backdrop-color: {{colors.surface.default.hex}};
+    --sidebar-border-color: {{colors.surface.default.hex}};
 
     --warning-bg-color: {{colors.tertiary_container.default.hex}};
     --warning-fg-color: {{colors.on_tertiary_container.default.hex}};

@@ -186,11 +186,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797603528,
-        "narHash": "sha256-VQsNVfbsH0Wfep2bbgxQpZOkmJwFXRWh1/qbKA1kZLE=",
+        "lastModified": 1797973850,
+        "narHash": "sha256-ThKjoLLr3E7IbYGyKkozuo7kNxYy/gy28Mc1DKt/7so=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "8b1afa010f2d5070001958508ad69811267ebac0",
+        "rev": "34a022239b08a9b62b02cf1edba0ade660db2e10",
         "type": "github"
       },
       "original": {
@@ -484,11 +484,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1797600349,
-        "narHash": "sha256-inok6SGBrE9P3nHRjC4XOthowK084ap0B0Nj0WW+Eq4=",
+        "lastModified": 1798016248,
+        "narHash": "sha256-St/fpkVXn9XHrEY2zEbB5I40BjkKba+6a56ghsLMaXA=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "8c7cf6e2e869078311a46ae338867d1d3ea24111",
+        "rev": "a1b6ffad602decd05ee7b7766db748575df64c5c",
         "type": "github"
       },
       "original": {
@@ -582,11 +582,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797536781,
-        "narHash": "sha256-ugNJBiswm0hTbp25L6IcTITAaxZ6Gt1ZxVkjWMXobUA=",
+        "lastModified": 1797970600,
+        "narHash": "sha256-hiRweZPEI62XXTnT4tDrR3O//lFeoLfq5aWgTuO0pSo=",
         "ref": "refs/heads/master",
-        "rev": "07be95d2f3caad41e26e4071eb22fa07956fdf01",
-        "revCount": 342,
+        "rev": "444f8953bee5fe89ae61743eceb09db4d19be48e",
+        "revCount": 330,
         "type": "git",
         "url": "file:///home/leif/.config/quickshell"
       },

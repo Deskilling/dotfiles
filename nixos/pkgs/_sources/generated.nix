@@ -8,11 +8,11 @@
 {
   modrinth-app = {
     pname = "modrinth-app";
-    version = "0.24.2";
+    version = "0.25.1";
     src = fetchurl {
-      url = "https://launcher-files.modrinth.com/versions/0.24.2/linux/Modrinth%20App_0.24.2_amd64.deb";
+      url = "https://launcher-files.modrinth.com/versions/0.25.1/linux/Modrinth%20App_0.25.1_amd64.deb";
       name = "modrinth-app.deb";
-      sha256 = "sha256-naliXvb1xnJMQ77eZBq+StbW8aP2VguY6LM9erSs9NQ=";
+      sha256 = "sha256-nX2GKfjEA01jibjnfBWFDPlxf7s+bS6iSCz3E/ni+nU=";
     };
   };
 }
