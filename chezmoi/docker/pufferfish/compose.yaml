@@ -14,7 +14,3 @@ services:
       - ./pufferpanel-config:/etc/pufferpanel
       - ./pufferpanel-servers:/var/lib/pufferpanel:z
       - /var/run/docker.sock:/var/run/docker.sock
-
-volumes:
-  pufferpanel-config:
-  pufferpanel-servers:
