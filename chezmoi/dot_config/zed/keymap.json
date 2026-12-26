@@ -1,0 +1,79 @@
+// Alt on Linux, same keys with cmd on macOS (cmd-t = file finder there too)
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-t": "file_finder::Toggle",
+      "alt-shift-t": "project_symbols::Toggle",
+      "alt-shift-p": "command_palette::Toggle",
+      "alt-shift-f": "pane::DeploySearch",
+      "alt-s": "workspace::Save",
+      "alt-shift-s": "workspace::SaveAs",
+      "alt-o": "workspace::Open",
+      "alt-n": "workspace::NewFile",
+      "alt-w": "pane::CloseActiveItem",
+      "alt-b": "workspace::ToggleLeftDock",
+      "alt-j": "workspace::ToggleBottomDock",
+      "alt-shift-e": "project_panel::ToggleFocus",
+      "alt-,": "zed::OpenSettings",
+      "cmd-t": "file_finder::Toggle",
+      "cmd-shift-t": "project_symbols::Toggle",
+      "cmd-shift-p": "command_palette::Toggle",
+      "cmd-shift-f": "pane::DeploySearch",
+      "cmd-s": "workspace::Save",
+      "cmd-shift-s": "workspace::SaveAs",
+      "cmd-o": "workspace::Open",
+      "cmd-n": "workspace::NewFile",
+      "cmd-w": "pane::CloseActiveItem",
+      "cmd-b": "workspace::ToggleLeftDock",
+      "cmd-j": "workspace::ToggleBottomDock",
+      "cmd-shift-e": "project_panel::ToggleFocus",
+      "cmd-,": "zed::OpenSettings"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "alt-f": "buffer_search::Deploy",
+      "cmd-f": "buffer_search::Deploy"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-f": "buffer_search::Deploy",
+      "alt-z": "editor::Undo",
+      "alt-shift-z": "editor::Redo",
+      "alt-c": "editor::Copy",
+      "alt-x": "editor::Cut",
+      "alt-v": "editor::Paste",
+      "alt-a": "editor::SelectAll",
+      "alt-d": "editor::SelectNext",
+      "alt-l": "editor::SelectLine",
+      "alt-g": "go_to_line::Toggle",
+      "alt-shift-o": "outline::Toggle",
+      "cmd-f": "buffer_search::Deploy",
+      "cmd-z": "editor::Undo",
+      "cmd-shift-z": "editor::Redo",
+      "cmd-c": "editor::Copy",
+      "cmd-x": "editor::Cut",
+      "cmd-v": "editor::Paste",
+      "cmd-a": "editor::SelectAll",
+      "cmd-d": "editor::SelectNext",
+      "cmd-l": "editor::SelectLine",
+      "cmd-g": "go_to_line::Toggle",
+      "cmd-shift-o": "outline::Toggle"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-c": "terminal::Copy",
+      "alt-v": "terminal::Paste",
+      "alt-f": "buffer_search::Deploy",
+      "cmd-c": "terminal::Copy",
+      "cmd-v": "terminal::Paste",
+      "cmd-f": "buffer_search::Deploy"
+    }
+  }
+]
