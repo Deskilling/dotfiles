@@ -10,13 +10,33 @@
     ../../modules/system/amd.nix
   ];
 
-  # Windows dual boot (uuid from `lsblk -f`)
-  boot.loader.grub.extraEntries = lib.mkBefore ''
-    menuentry "Windows" {
-      search --fs-uuid --set=root D0B4-0B0C
-      chainloader /EFI/Microsoft/Boot/bootmgfw.efi
-    }
-  '';
+  boot.loader.grub.enable = lib.mkForce false;
+  boot.loader.timeout = 30;
+
+  boot.loader.limine = {
+    enable = true;
+    maxGenerations = 3;
+    enableEditor = false;
+    secureBoot.enable = true;
+    enrollConfig = true;
+    validateChecksums = true;
+    style = {
+      backdrop = "000000";
+      interface = {
+        helpHidden = true;
+        branding = "NixOS";
+        brandingColor = "5";
+      };
+      graphicalTerminal = {
+        margin = 0;
+      };
+    };
+    extraEntries = ''
+      /Windows
+          protocol: efi_chainload
+          path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
+    '';
+  };
 
   system.stateVersion = "26.05";
 

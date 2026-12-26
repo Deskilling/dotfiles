@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  environment.systemPackages = [ pkgs.sbctl ];
+
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
     kernelParams = [
