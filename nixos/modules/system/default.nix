@@ -3,6 +3,7 @@
     ./audio.nix
     ./bluetooth.nix
     ./boot.nix
+    ./chezmoi.nix
     ./hardware.nix
     ./keyd.nix
     ./locale.nix

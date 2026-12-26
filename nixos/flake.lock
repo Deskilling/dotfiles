@@ -582,17 +582,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797970600,
-        "narHash": "sha256-hiRweZPEI62XXTnT4tDrR3O//lFeoLfq5aWgTuO0pSo=",
-        "ref": "refs/heads/master",
-        "rev": "444f8953bee5fe89ae61743eceb09db4d19be48e",
-        "revCount": 330,
+        "lastModified": 1797989591,
+        "narHash": "sha256-pULdD3MYqA7jDQw/E12/U5dm/0AAmYlBR2ljfrKCl1o=",
+        "ref": "refs/heads/main",
+        "rev": "3f5cf768ad4bc139d353696371d19236918b6e25",
+        "revCount": 333,
         "type": "git",
-        "url": "file:///home/leif/.config/quickshell"
+        "url": "ssh://git@github.com/Deskilling/quickshell-config"
       },
       "original": {
         "type": "git",
-        "url": "file:///home/leif/.config/quickshell"
+        "url": "ssh://git@github.com/Deskilling/quickshell-config"
       }
     },
     "scenefx": {

@@ -6,6 +6,7 @@
     ./games.nix
     ./librewolf.nix
     ./media.nix
+    ./user-list.nix
     ./utils.nix
   ];
 }

@@ -15,7 +15,7 @@
     hyprland.url = "github:hyprwm/Hyprland";
 
     saft = {
-      url = "git+file:///home/leif/.config/quickshell";
+      url = "git+ssh://git@github.com/Deskilling/quickshell-config";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

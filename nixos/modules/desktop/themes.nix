@@ -11,17 +11,21 @@
     shared-mime-info
     librsvg
     matugen
+    darkman
   ];
 
   programs.dconf.profiles.user.databases = [
     {
       settings."org/gnome/desktop/interface" = {
-        icon-theme = "Fluent-dark";
-        gtk-theme = "adw-gtk3-dark";
-        color-scheme = "prefer-dark";
+        icon-theme = "Fluent";
+        gtk-theme = "adw-gtk3";
         cursor-theme = "Bibata-Modern-Classic";
         cursor-size = lib.gvariant.mkInt32 24;
       };
     }
   ];
+
+  systemd.packages = [ pkgs.darkman ];
+  services.dbus.packages = [ pkgs.darkman ];
+  systemd.user.services.darkman.wantedBy = [ "graphical-session.target" ];
 }
