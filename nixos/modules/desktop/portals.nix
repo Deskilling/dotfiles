@@ -1,8 +1,12 @@
 { pkgs, ... }:
 {
   xdg.portal = {
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+    extraPortals = [
+      pkgs.xdg-desktop-portal-gtk
+      pkgs.gnome-keyring
+    ];
     config.common.default = [ "gtk" ];
+    config.common."org.freedesktop.impl.portal.Secret" = [ "gnome-keyring" ];
     config.common."org.freedesktop.impl.portal.Settings" = [
       "darkman"
       "gtk"

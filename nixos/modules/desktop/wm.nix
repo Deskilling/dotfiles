@@ -13,6 +13,10 @@
 
   services.gnome.sushi.enable = true;
 
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.ly.enableGnomeKeyring = true;
+  programs.seahorse.enable = true;
+
   environment.systemPackages = with pkgs; [
     rofi
     rio
@@ -25,5 +29,8 @@
     slurp
   ];
 
-  environment.sessionVariables.NIXOS_OZONE_WL = "1";
+  environment.sessionVariables = {
+    NIXOS_OZONE_WL = "1";
+    SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/gcr/ssh";
+  };
 }
