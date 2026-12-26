@@ -11,6 +11,5 @@ alias cm "chezmoi"
 alias py "python3.14"
 
 {{ if .nix -}}
-alias rebuild "nh os switch ~/dotfiles/nixos#desktop";
-alias update "nvfetcher -c ~/dotfiles/nixos/pkgs/nvfetcher.toml -o ~/dotfiles/nixos/pkgs/_sources; and nh os switch --update ~/dotfiles/nixos#desktop; and pkg u";
+alias update "rebuild --update";
 {{- end }}
