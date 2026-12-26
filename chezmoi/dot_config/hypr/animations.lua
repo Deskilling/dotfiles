@@ -21,3 +21,6 @@ hl.animation({ enabled = true, leaf = "windowsMove", speed = 3, bezier = "oversh
 hl.animation({ enabled = true, leaf = "fade", speed = 3, bezier = "easeOutCubic" })
 hl.animation({ enabled = true, leaf = "workspaces", speed = 3, bezier = "overshot", style = "slide" })
 hl.animation({ enabled = true, leaf = "specialWorkspace", speed = 3, bezier = "overshot", style = "slide" })
+
+hl.animation({ enabled = true, leaf = "border", speed = 6, bezier = "easeOutCubic" })
+hl.animation({ enabled = true, leaf = "borderangle", speed = 40, bezier = "easeOutCubic", style = "once" })

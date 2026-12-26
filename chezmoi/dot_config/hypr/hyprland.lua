@@ -10,8 +10,8 @@ require("colors")
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-        gaps_in          = 5,
-        gaps_out         = 10,
+        gaps_in          = 4,
+        gaps_out         = 12,
 
         border_size      = 2,
 
@@ -24,24 +24,31 @@ hl.config({
     },
 
     decoration = {
-        rounding         = 6,
+        rounding         = 10,
         rounding_power   = 2,
 
         active_opacity   = 1.0,
-        inactive_opacity = 1.0,
+        inactive_opacity = 0.7,
+
+        dim_inactive     = false,
+        dim_strength     = 0.25,
 
         blur             = {
             enabled  = true,
             variant  = "kawase",
-            size     = 4,
+            size     = 3,
             passes   = 2,
-            vibrancy = 0.2,
+            noise    = 0.01,
+            contrast = 0.95,
+            brightness = 0.4,
+            vibrancy = 0.25,
+            vibrancy_darkness = 0.1,
             popups   = true
         },
 
         shadow           = {
             enabled = true,
-            range        = 20,
+            range        = 24,
             render_power = 3
         },
 
