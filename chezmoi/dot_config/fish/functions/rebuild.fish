@@ -1,5 +1,5 @@
 function rebuild
-    set -l repo ~/dotfiles_next
+    set -l repo ~/dotfiles
     set -l host (hostname)
     set -l update 0
     contains -- --update $argv; and set update 1
@@ -25,18 +25,20 @@ function rebuild
     end
 
     # stage 2 neue changed files
-    set_color yellow; echo "HAB GNOMEHD ANGERUFFEN DAS WÜRDE CHEZMOI ÄNDERN:"; set_color normal
     set -l pending (chezmoi status --source $repo/chezmoi 2>/dev/null | string match -r '^ \S.*')
     if test (count $pending) -gt 0
+        set_color yellow; echo "HAB GNOMEHD ANGERUFFEN DAS WÜRDE CHEZMOI ÄNDERN:"; set_color normal
         printf '%s\n' $pending
-    else
-        echo "(none)"
     end
 
     # stage 3 diffs ig
     if test $update -eq 1
         nvfetcher -c $repo/nixos/pkgs/nvfetcher.toml -o $repo/nixos/pkgs/_sources
-        and nh os switch --ask --update $repo/nixos#$host -- --impure
+        or return 1
+
+        # rb first then switch €€€
+        nh os build --update $repo/nixos#$host -- --impure
+        and nh os switch --ask $repo/nixos#$host -- --impure
     else
         nh os switch --ask $repo/nixos#$host -- --impure
     end
