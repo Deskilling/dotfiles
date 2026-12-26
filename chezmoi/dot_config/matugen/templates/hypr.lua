@@ -6,9 +6,16 @@ local secondary = "rgb({{colors.secondary.default.hex_stripped}})"
 local error = "rgb({{colors.error.default.hex_stripped}})"
 
 hl.config({
+
+    decoration = {
+        shadow = {
+            color = "rgba({{colors.primary.default.hex_stripped}}55)",
+            color_inactive = "rgba({{colors.shadow.default.hex_stripped}}66)",
+        },
+    },
     general = {
         col = {
-            active_border = primary,
+            active_border = { colors = { primary, secondary }, angle = 45 },
             inactive_border = surface,
         },
     },
