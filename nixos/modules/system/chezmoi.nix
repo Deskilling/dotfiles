@@ -9,6 +9,6 @@
       RemainAfterExit = true;
       User = "leif";
     };
-    script = "${pkgs.chezmoi}/bin/chezmoi apply --no-tty --source ${../../../chezmoi}";
+    script = "${pkgs.chezmoi}/bin/chezmoi apply --no-tty --force --source ${../../../chezmoi}";
   };
 }
